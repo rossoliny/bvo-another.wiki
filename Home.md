@@ -1,2 +1,2 @@
-Welcome to the bvo-another wiki!
+Welcome to the bvo-another wiki
 
